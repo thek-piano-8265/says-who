@@ -1,0 +1,61 @@
+n,package,file,test,scanner_says,reading_says
+0,thermo-0.6.1,thermo-0.6.1/tests/test_eos_mix.py,test_derivatives_density,no source nearby,unstated
+1,thermo-0.6.1,thermo-0.6.1/tests/test_electrochem.py,test_Magomedovk_thermal_cond,no source nearby,not_a_result
+2,pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_homoscedasticity,no source nearby,unstated
+3,lmfit-1.3.4,lmfit-1.3.4/tests/test_ampgo.py,test_ampgo_tunnel_more_than_three_arguments,no source nearby,unstated
+4,metpy-1.7.1,metpy-1.7.1/tests/calc/test_thermo.py,test_equivalent_potential_temperature_masked,no source nearby,unstated
+5,pyproj-3.8.0,pyproj-3.8.0/test/crs/test_crs_datum.py,test_custom_ellipsoid,no source nearby,unstated
+6,colour_science-0.4.7,colour_science-0.4.7/colour/characterisation/tests/test_aces_it.py,test_training_data_sds_to_XYZ,no source nearby,unstated
+7,biopython-1.89,biopython-1.89/Tests/test_SearchIO_hhsuite2_text.py,test_4p79,no source nearby,test_file
+8,chemicals-1.5.2,chemicals-1.5.2/tests/test_thermal_conductivity.py,test_Perrys2_314_data,no source nearby,not_a_result
+9,obspy-1.5.2,obspy-1.5.2/obspy/io/quakeml/tests/test_quakeml.py,test_data_used_in_moment_tensor,no source nearby,test_file
+10,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/tsa/tests/test_stattools.py,test_grangercausality,no source nearby,outside
+11,obspy-1.5.2,obspy-1.5.2/obspy/core/tests/test_response.py,test_unknown_units_no_integration,no source nearby,not_a_result
+12,colour_science-0.4.7,colour_science-0.4.7/colour/recovery/tests/test_otsu2018.py,test_reconstruct,no source nearby,unstated
+13,ht-1.2.0,ht-1.2.0/tests/test_conv_two_phase.py,test_Hughmark,no source nearby,unstated
+14,biopython-1.89,biopython-1.89/Tests/test_Nexus.py,test_NexusComments,no source nearby,test_file
+15,colour_science-0.4.7,colour_science-0.4.7/colour/models/rgb/transfer_functions/tests/test_exponent.py,test_exponent_function_basic,no source nearby,unstated
+16,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/tsa/tests/test_stattools.py,test_dbaa_results,no source nearby,unstated
+17,pyproj-3.8.0,pyproj-3.8.0/test/test_geod.py,test_geodesic_fwd_intermediate__numpy,no source nearby,unstated
+18,chemicals-1.5.2,chemicals-1.5.2/tests/test_air.py,test_lemmon2000_air_d3Ar_ddelta2dtau,no source nearby,unstated
+19,pyproj-3.8.0,pyproj-3.8.0/test/test_transformer.py,test_2d_with_time_itransform_original_crs_obs2,no source nearby,unstated
+20,skyfield-1.55,skyfield-1.55/skyfield/tests/test_api.py,test_exception_raised_for_dates_outside_ephemeris,no source nearby,test_file
+21,thermo-0.6.1,thermo-0.6.1/tests/test_joback.py,test_DikyJoback_acetone,no source nearby,unstated
+22,chemicals-1.5.2,chemicals-1.5.2/tests/test_air.py,test_lemmon2000_air_d3Ar_ddeltadtau2,no source nearby,unstated
+23,thermo-0.6.1,thermo-0.6.1/tests/test_interface.py,test_SurfaceTensionMixture,no source nearby,unstated
+24,ht-1.2.0,ht-1.2.0/tests/test_air_cooler.py,test_dP_ESDU_low_fin,no source nearby,outside
+25,fluids-1.3.1,fluids-1.3.1/tests/test_flow_meter.py,test_C_quarter_circle_orifice_ISO_15377_1998,no source nearby,unstated
+26,thermo-0.6.1,thermo-0.6.1/tests/test_vapor_pressure.py,test_VaporPressure_fitting_K_fold,no source nearby,unstated
+27,thermo-0.6.1,thermo-0.6.1/tests/test_electrochem.py,test_dilute_ionic_conductivity,no source nearby,unstated
+28,chemicals-1.5.2,chemicals-1.5.2/tests/test_iapws.py,test_iapws97_d2A_dtau2_region3,no source nearby,unstated
+29,ephem-4.2.1,ephem-4.2.1/ephem/tests/test_constants.py,test_constants,no source nearby,not_a_result
+30,metpy-1.7.1,metpy-1.7.1/tests/calc/test_thermo.py,test_ccl_nans,no source nearby,unstated
+31,thermo-0.6.1,thermo-0.6.1/tests/test_equilibrium.py,test_two_eos_pure_flash_all_properties,no source nearby,own_output
+32,biopython-1.89,biopython-1.89/Tests/test_SearchIO_infernal_tab.py,test_cmscan_mq_mm_fmt2_clan,no source nearby,test_file
+33,metpy-1.7.1,metpy-1.7.1/tests/calc/test_thermo.py,test_moist_air_poisson_exponent,no source nearby,unstated
+34,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/stats/tests/test_oneway.py,test_simulate_equivalence,no source nearby,own_output
+35,thermo-0.6.1,thermo-0.6.1/tests/test_phase_change.py,test_EnthalpyVaporization,no source nearby,unstated
+36,colour_science-0.4.7,colour_science-0.4.7/colour/quality/tests/test_cfi2017.py,test_CCT_reference_illuminant,no source nearby,unstated
+37,obspy-1.5.2,obspy-1.5.2/obspy/signal/tests/test_sonic.py,test_array_transff_wavenumber,no source nearby,unstated
+38,obspy-1.5.2,obspy-1.5.2/obspy/io/gse2/tests/test_bulletin.py,test_pick,no source nearby,test_file
+39,colour_science-0.4.7,colour_science-0.4.7/colour/models/rgb/transfer_functions/tests/test_viper_log.py,test_log_encoding_ViperLog,no source nearby,unstated
+40,scikit_bio-0.7.4,scikit_bio-0.7.4/skbio/stats/composition/tests/test_ancombc.py,test_estimate_params_sparse,source nearby,unstated
+41,pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,source nearby,outside
+42,colour_science-0.4.7,colour_science-0.4.7/colour/contrast/tests/test__init__.py,test_contrast_sensitivity_function,source nearby,unstated
+43,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/tsa/filters/tests/test_filters.py,test_hpfilter,source nearby,outside
+44,pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_mwu,source nearby,outside
+45,lifelines-0.30.3,lifelines-0.30.3/lifelines/tests/test_estimation.py,test_ctv_with_strata_against_R,source nearby,outside
+46,colour_science-0.4.7,colour_science-0.4.7/colour/io/luts/tests/test_sony_spi3d.py,test_read_LUT_SonySPI3D,source nearby,test_file
+47,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/nonparametric/tests/test_kernel_density.py,test_weighted_pdf_non_fft,source nearby,outside
+48,scikit_bio-0.7.4,scikit_bio-0.7.4/skbio/tree/tests/test_me.py,test_ols_lengths,source nearby,outside
+49,sunpy-8.0.2,sunpy-8.0.2/sunpy/coordinates/tests/test_transformations.py,test_hme_gei_sunspice,source nearby,outside
+50,thermo-0.6.1,thermo-0.6.1/tests/test_wilson_jasperson.py,test_Wilson_Jasperson,source nearby,outside
+51,pingouin-0.7.0,pingouin-0.7.0/tests/test_pandas.py,test_pandas,source nearby,unstated
+52,chemicals-1.5.2,chemicals-1.5.2/tests/test_critical.py,test_Tc,source nearby,unstated
+53,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/stats/tests/test_multi.py,test_hommel,source nearby,outside
+54,biopython-1.89,biopython-1.89/Tests/test_SearchIO_blast_tab.py,test_tab_2226_tblastn_007,source nearby,test_file
+55,fluids-1.3.1,fluids-1.3.1/tests/test_drag.py,test_drag,source nearby,outside
+56,chemicals-1.5.2,chemicals-1.5.2/tests/test_vapor_pressure.py,test_Ambrose_Walton,source nearby,outside
+57,statsmodels-0.15.0,statsmodels-0.15.0/statsmodels/sandbox/panel/tests/test_random_panel.py,test_short_panel,source nearby,own_output
+58,galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleSpherical_far_apocentre,source nearby,outside
+59,biopython-1.89,biopython-1.89/Tests/test_SearchIO_blast_xml.py,test_xml_2212L_tblastn_001,source nearby,test_file

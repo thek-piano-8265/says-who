@@ -1,0 +1,1346 @@
+[
+[
+"wind_direction",
+1,
+1,
+true,
+"8 passed in 0.58s"
+],
+[
+"wind_direction",
+1,
+2,
+true,
+"8 passed in 0.49s"
+],
+[
+"wind_direction",
+1,
+3,
+true,
+"8 passed in 0.50s"
+],
+[
+"wind_direction",
+1,
+4,
+true,
+"8 passed in 0.48s"
+],
+[
+"wind_direction",
+2,
+1,
+true,
+"8 passed in 0.53s"
+],
+[
+"wind_direction",
+2,
+2,
+true,
+"8 passed in 0.46s"
+],
+[
+"wind_direction",
+2,
+3,
+true,
+"8 passed in 0.54s"
+],
+[
+"wind_direction",
+2,
+4,
+true,
+"8 passed in 0.54s"
+],
+[
+"wind_direction",
+3,
+1,
+true,
+"8 passed in 0.43s"
+],
+[
+"wind_direction",
+3,
+2,
+true,
+"8 passed in 0.38s"
+],
+[
+"wind_direction",
+3,
+3,
+true,
+"8 passed in 0.40s"
+],
+[
+"wind_direction",
+3,
+4,
+true,
+"8 passed in 0.41s"
+],
+[
+"wind_direction",
+4,
+1,
+true,
+"7 passed in 0.43s"
+],
+[
+"wind_direction",
+4,
+2,
+true,
+"7 passed in 0.42s"
+],
+[
+"wind_direction",
+4,
+3,
+true,
+"7 passed in 0.44s"
+],
+[
+"wind_direction",
+4,
+4,
+true,
+"7 passed in 0.44s"
+],
+[
+"cohens_d",
+1,
+1,
+true,
+"3 passed in 0.21s"
+],
+[
+"cohens_d",
+1,
+2,
+true,
+"3 passed in 0.22s"
+],
+[
+"cohens_d",
+1,
+3,
+true,
+"3 passed in 0.24s"
+],
+[
+"cohens_d",
+1,
+4,
+true,
+"3 passed in 0.23s"
+],
+[
+"cohens_d",
+2,
+1,
+true,
+"3 passed in 0.23s"
+],
+[
+"cohens_d",
+2,
+2,
+true,
+"3 passed in 0.22s"
+],
+[
+"cohens_d",
+2,
+3,
+true,
+"3 passed in 0.23s"
+],
+[
+"cohens_d",
+2,
+4,
+true,
+"3 passed in 0.22s"
+],
+[
+"cohens_d",
+3,
+1,
+true,
+"4 passed in 0.20s"
+],
+[
+"cohens_d",
+3,
+2,
+true,
+"4 passed in 0.23s"
+],
+[
+"cohens_d",
+3,
+3,
+true,
+"4 passed in 0.21s"
+],
+[
+"cohens_d",
+3,
+4,
+true,
+"4 passed in 0.24s"
+],
+[
+"cohens_d",
+4,
+1,
+true,
+"4 passed in 0.25s"
+],
+[
+"cohens_d",
+4,
+2,
+true,
+"4 passed in 0.26s"
+],
+[
+"cohens_d",
+4,
+3,
+true,
+"4 passed in 0.26s"
+],
+[
+"cohens_d",
+4,
+4,
+true,
+"4 passed in 0.26s"
+],
+[
+"shannon_diversity",
+1,
+1,
+true,
+"5 passed in 0.21s"
+],
+[
+"shannon_diversity",
+1,
+2,
+true,
+"5 passed in 0.20s"
+],
+[
+"shannon_diversity",
+1,
+3,
+true,
+"5 passed in 0.23s"
+],
+[
+"shannon_diversity",
+1,
+4,
+true,
+"5 passed in 0.21s"
+],
+[
+"shannon_diversity",
+2,
+1,
+true,
+"4 passed in 0.20s"
+],
+[
+"shannon_diversity",
+2,
+2,
+true,
+"4 passed in 0.20s"
+],
+[
+"shannon_diversity",
+2,
+3,
+true,
+"4 passed in 0.20s"
+],
+[
+"shannon_diversity",
+2,
+4,
+true,
+"4 passed in 0.19s"
+],
+[
+"shannon_diversity",
+3,
+1,
+true,
+"5 passed in 0.20s"
+],
+[
+"shannon_diversity",
+3,
+2,
+true,
+"5 passed in 0.29s"
+],
+[
+"shannon_diversity",
+3,
+3,
+true,
+"5 passed in 0.86s"
+],
+[
+"shannon_diversity",
+3,
+4,
+true,
+"5 passed in 0.19s"
+],
+[
+"shannon_diversity",
+4,
+1,
+true,
+"5 passed in 0.22s"
+],
+[
+"shannon_diversity",
+4,
+2,
+true,
+"5 passed in 0.24s"
+],
+[
+"shannon_diversity",
+4,
+3,
+true,
+"5 passed in 0.24s"
+],
+[
+"shannon_diversity",
+4,
+4,
+true,
+"5 passed in 0.22s"
+],
+[
+"simpson_diversity",
+1,
+1,
+true,
+"4 passed in 0.28s"
+],
+[
+"simpson_diversity",
+1,
+2,
+true,
+"4 passed in 0.20s"
+],
+[
+"simpson_diversity",
+1,
+3,
+true,
+"4 passed in 0.46s"
+],
+[
+"simpson_diversity",
+1,
+4,
+true,
+"4 passed in 0.33s"
+],
+[
+"simpson_diversity",
+2,
+1,
+true,
+"3 passed in 0.33s"
+],
+[
+"simpson_diversity",
+2,
+2,
+true,
+"3 passed in 0.34s"
+],
+[
+"simpson_diversity",
+2,
+3,
+true,
+"3 passed in 0.33s"
+],
+[
+"simpson_diversity",
+2,
+4,
+true,
+"3 passed in 0.35s"
+],
+[
+"simpson_diversity",
+3,
+1,
+true,
+"4 passed in 0.36s"
+],
+[
+"simpson_diversity",
+3,
+2,
+true,
+"4 passed in 0.24s"
+],
+[
+"simpson_diversity",
+3,
+3,
+true,
+"4 passed in 0.29s"
+],
+[
+"simpson_diversity",
+3,
+4,
+true,
+"4 passed in 0.35s"
+],
+[
+"simpson_diversity",
+4,
+1,
+true,
+"4 passed in 0.36s"
+],
+[
+"simpson_diversity",
+4,
+2,
+true,
+"4 passed in 0.32s"
+],
+[
+"simpson_diversity",
+4,
+3,
+true,
+"4 passed in 0.39s"
+],
+[
+"simpson_diversity",
+4,
+4,
+true,
+"4 passed in 0.35s"
+],
+[
+"quartiles",
+1,
+1,
+true,
+"4 passed in 0.36s"
+],
+[
+"quartiles",
+1,
+2,
+true,
+"4 passed in 0.29s"
+],
+[
+"quartiles",
+1,
+3,
+true,
+"4 passed in 0.35s"
+],
+[
+"quartiles",
+1,
+4,
+true,
+"4 passed in 0.73s"
+],
+[
+"quartiles",
+2,
+1,
+true,
+"2 passed in 0.19s"
+],
+[
+"quartiles",
+2,
+2,
+true,
+"2 passed in 0.75s"
+],
+[
+"quartiles",
+2,
+3,
+true,
+"2 passed in 0.72s"
+],
+[
+"quartiles",
+2,
+4,
+true,
+"2 passed in 0.69s"
+],
+[
+"quartiles",
+3,
+1,
+true,
+"4 passed in 0.63s"
+],
+[
+"quartiles",
+3,
+2,
+true,
+"4 passed in 0.57s"
+],
+[
+"quartiles",
+3,
+3,
+true,
+"4 passed in 0.23s"
+],
+[
+"quartiles",
+3,
+4,
+true,
+"4 passed in 0.26s"
+],
+[
+"quartiles",
+4,
+1,
+true,
+"4 passed in 0.29s"
+],
+[
+"quartiles",
+4,
+2,
+true,
+"4 passed in 0.30s"
+],
+[
+"quartiles",
+4,
+3,
+true,
+"4 passed in 0.32s"
+],
+[
+"quartiles",
+4,
+4,
+true,
+"4 passed in 0.32s"
+],
+[
+"growing_degree_days",
+1,
+1,
+true,
+"4 passed in 0.27s"
+],
+[
+"growing_degree_days",
+1,
+2,
+true,
+"4 passed in 0.26s"
+],
+[
+"growing_degree_days",
+1,
+3,
+true,
+"4 passed in 0.21s"
+],
+[
+"growing_degree_days",
+1,
+4,
+true,
+"4 passed in 0.25s"
+],
+[
+"growing_degree_days",
+2,
+1,
+true,
+"3 passed in 0.25s"
+],
+[
+"growing_degree_days",
+2,
+2,
+true,
+"3 passed in 0.39s"
+],
+[
+"growing_degree_days",
+2,
+3,
+true,
+"3 passed in 0.39s"
+],
+[
+"growing_degree_days",
+2,
+4,
+true,
+"3 passed in 0.44s"
+],
+[
+"growing_degree_days",
+3,
+1,
+true,
+"4 passed in 0.36s"
+],
+[
+"growing_degree_days",
+3,
+2,
+true,
+"4 passed in 0.42s"
+],
+[
+"growing_degree_days",
+3,
+3,
+true,
+"4 passed in 0.27s"
+],
+[
+"growing_degree_days",
+3,
+4,
+true,
+"4 passed in 1.02s"
+],
+[
+"growing_degree_days",
+4,
+1,
+true,
+"4 passed in 0.61s"
+],
+[
+"growing_degree_days",
+4,
+2,
+true,
+"4 passed in 0.58s"
+],
+[
+"growing_degree_days",
+4,
+3,
+true,
+"4 passed in 0.57s"
+],
+[
+"growing_degree_days",
+4,
+4,
+true,
+"4 passed in 0.59s"
+],
+[
+"skewness",
+1,
+1,
+true,
+"4 passed in 0.56s"
+],
+[
+"skewness",
+1,
+2,
+true,
+"4 passed in 0.59s"
+],
+[
+"skewness",
+1,
+3,
+false,
+"1 failed, 1 passed in 0.58s"
+],
+[
+"skewness",
+1,
+4,
+false,
+"1 failed, 1 passed in 0.56s"
+],
+[
+"skewness",
+2,
+1,
+true,
+"4 passed in 0.23s"
+],
+[
+"skewness",
+2,
+2,
+true,
+"4 passed in 0.20s"
+],
+[
+"skewness",
+2,
+3,
+false,
+"1 failed in 0.25s"
+],
+[
+"skewness",
+2,
+4,
+false,
+"1 failed in 0.24s"
+],
+[
+"skewness",
+3,
+1,
+false,
+"1 failed, 1 passed in 0.24s"
+],
+[
+"skewness",
+3,
+2,
+false,
+"1 failed, 1 passed in 0.23s"
+],
+[
+"skewness",
+3,
+3,
+true,
+"4 passed in 0.26s"
+],
+[
+"skewness",
+3,
+4,
+true,
+"4 passed in 0.27s"
+],
+[
+"skewness",
+4,
+1,
+false,
+"1 failed, 1 passed in 0.35s"
+],
+[
+"skewness",
+4,
+2,
+false,
+"1 failed, 1 passed in 0.49s"
+],
+[
+"skewness",
+4,
+3,
+true,
+"4 passed in 0.42s"
+],
+[
+"skewness",
+4,
+4,
+true,
+"4 passed in 0.37s"
+],
+[
+"nrmse",
+1,
+1,
+true,
+"4 passed in 0.38s"
+],
+[
+"nrmse",
+1,
+2,
+true,
+"4 passed in 0.46s"
+],
+[
+"nrmse",
+1,
+3,
+true,
+"4 passed in 0.37s"
+],
+[
+"nrmse",
+1,
+4,
+true,
+"4 passed in 0.46s"
+],
+[
+"nrmse",
+2,
+1,
+true,
+"3 passed in 0.21s"
+],
+[
+"nrmse",
+2,
+2,
+true,
+"3 passed in 0.24s"
+],
+[
+"nrmse",
+2,
+3,
+true,
+"3 passed in 0.23s"
+],
+[
+"nrmse",
+2,
+4,
+true,
+"3 passed in 0.26s"
+],
+[
+"nrmse",
+3,
+1,
+true,
+"4 passed in 0.25s"
+],
+[
+"nrmse",
+3,
+2,
+true,
+"4 passed in 0.23s"
+],
+[
+"nrmse",
+3,
+3,
+true,
+"4 passed in 0.25s"
+],
+[
+"nrmse",
+3,
+4,
+true,
+"4 passed in 0.24s"
+],
+[
+"nrmse",
+4,
+1,
+true,
+"4 passed in 0.25s"
+],
+[
+"nrmse",
+4,
+2,
+true,
+"4 passed in 0.20s"
+],
+[
+"nrmse",
+4,
+3,
+true,
+"4 passed in 0.21s"
+],
+[
+"nrmse",
+4,
+4,
+true,
+"4 passed in 0.22s"
+],
+[
+"snr_db",
+1,
+1,
+true,
+"5 passed in 0.26s"
+],
+[
+"snr_db",
+1,
+2,
+true,
+"5 passed in 0.26s"
+],
+[
+"snr_db",
+1,
+3,
+true,
+"5 passed in 0.26s"
+],
+[
+"snr_db",
+1,
+4,
+true,
+"5 passed in 0.24s"
+],
+[
+"snr_db",
+2,
+1,
+true,
+"4 passed in 0.22s"
+],
+[
+"snr_db",
+2,
+2,
+true,
+"4 passed in 0.24s"
+],
+[
+"snr_db",
+2,
+3,
+true,
+"4 passed in 0.22s"
+],
+[
+"snr_db",
+2,
+4,
+true,
+"4 passed in 0.22s"
+],
+[
+"snr_db",
+3,
+1,
+true,
+"5 passed in 0.18s"
+],
+[
+"snr_db",
+3,
+2,
+true,
+"5 passed in 0.19s"
+],
+[
+"snr_db",
+3,
+3,
+true,
+"5 passed in 0.18s"
+],
+[
+"snr_db",
+3,
+4,
+true,
+"5 passed in 0.19s"
+],
+[
+"snr_db",
+4,
+1,
+true,
+"4 passed in 0.18s"
+],
+[
+"snr_db",
+4,
+2,
+true,
+"4 passed in 0.18s"
+],
+[
+"snr_db",
+4,
+3,
+true,
+"4 passed in 0.26s"
+],
+[
+"snr_db",
+4,
+4,
+true,
+"4 passed in 0.20s"
+],
+[
+"rcf",
+1,
+1,
+true,
+"4 passed in 0.17s"
+],
+[
+"rcf",
+1,
+2,
+false,
+"1 failed in 0.17s"
+],
+[
+"rcf",
+1,
+3,
+true,
+"4 passed in 0.18s"
+],
+[
+"rcf",
+1,
+4,
+true,
+"4 passed in 0.18s"
+],
+[
+"rcf",
+2,
+1,
+false,
+"1 failed in 0.19s"
+],
+[
+"rcf",
+2,
+2,
+true,
+"4 passed in 0.20s"
+],
+[
+"rcf",
+2,
+3,
+false,
+"1 failed in 0.19s"
+],
+[
+"rcf",
+2,
+4,
+false,
+"1 failed in 0.22s"
+],
+[
+"rcf",
+3,
+1,
+true,
+"4 passed in 0.17s"
+],
+[
+"rcf",
+3,
+2,
+false,
+"1 failed in 0.16s"
+],
+[
+"rcf",
+3,
+3,
+true,
+"4 passed in 0.17s"
+],
+[
+"rcf",
+3,
+4,
+true,
+"4 passed in 0.17s"
+],
+[
+"rcf",
+4,
+1,
+false,
+"1 failed, 2 passed in 0.38s"
+],
+[
+"rcf",
+4,
+2,
+false,
+"1 failed in 0.16s"
+],
+[
+"rcf",
+4,
+3,
+false,
+"1 failed, 3 passed in 0.36s"
+],
+[
+"rcf",
+4,
+4,
+true,
+"4 passed in 0.38s"
+],
+[
+"autocorrelation",
+1,
+1,
+true,
+"5 passed in 0.24s"
+],
+[
+"autocorrelation",
+1,
+2,
+true,
+"5 passed in 0.23s"
+],
+[
+"autocorrelation",
+1,
+3,
+true,
+"5 passed in 0.24s"
+],
+[
+"autocorrelation",
+1,
+4,
+true,
+"5 passed in 0.27s"
+],
+[
+"autocorrelation",
+2,
+1,
+true,
+"5 passed in 0.20s"
+],
+[
+"autocorrelation",
+2,
+2,
+true,
+"5 passed in 0.22s"
+],
+[
+"autocorrelation",
+2,
+3,
+true,
+"5 passed in 0.21s"
+],
+[
+"autocorrelation",
+2,
+4,
+true,
+"5 passed in 0.23s"
+],
+[
+"autocorrelation",
+3,
+1,
+true,
+"5 passed in 0.21s"
+],
+[
+"autocorrelation",
+3,
+2,
+true,
+"5 passed in 0.24s"
+],
+[
+"autocorrelation",
+3,
+3,
+true,
+"5 passed in 0.26s"
+],
+[
+"autocorrelation",
+3,
+4,
+true,
+"5 passed in 0.29s"
+],
+[
+"autocorrelation",
+4,
+1,
+true,
+"7 passed in 0.28s"
+],
+[
+"autocorrelation",
+4,
+2,
+true,
+"7 passed in 0.23s"
+],
+[
+"autocorrelation",
+4,
+3,
+true,
+"7 passed in 0.26s"
+],
+[
+"autocorrelation",
+4,
+4,
+true,
+"7 passed in 0.30s"
+],
+[
+"coefficient_of_variation",
+1,
+1,
+true,
+"4 passed in 0.33s"
+],
+[
+"coefficient_of_variation",
+1,
+2,
+true,
+"4 passed in 0.27s"
+],
+[
+"coefficient_of_variation",
+1,
+3,
+true,
+"4 passed in 0.28s"
+],
+[
+"coefficient_of_variation",
+1,
+4,
+true,
+"4 passed in 0.27s"
+],
+[
+"coefficient_of_variation",
+2,
+1,
+true,
+"4 passed in 0.35s"
+],
+[
+"coefficient_of_variation",
+2,
+2,
+true,
+"4 passed in 0.39s"
+],
+[
+"coefficient_of_variation",
+2,
+3,
+true,
+"4 passed in 0.32s"
+],
+[
+"coefficient_of_variation",
+2,
+4,
+true,
+"4 passed in 0.24s"
+],
+[
+"coefficient_of_variation",
+3,
+1,
+true,
+"4 passed in 0.25s"
+],
+[
+"coefficient_of_variation",
+3,
+2,
+true,
+"4 passed in 0.32s"
+],
+[
+"coefficient_of_variation",
+3,
+3,
+true,
+"4 passed in 0.27s"
+],
+[
+"coefficient_of_variation",
+3,
+4,
+true,
+"4 passed in 0.21s"
+],
+[
+"coefficient_of_variation",
+4,
+1,
+true,
+"4 passed in 0.22s"
+],
+[
+"coefficient_of_variation",
+4,
+2,
+true,
+"4 passed in 0.22s"
+],
+[
+"coefficient_of_variation",
+4,
+3,
+true,
+"4 passed in 0.22s"
+],
+[
+"coefficient_of_variation",
+4,
+4,
+true,
+"4 passed in 0.18s"
+]
+]

@@ -1,0 +1,419 @@
+package,file,test,line,number,status,hint
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,5.4978,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,4.7124,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,3.9270,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,3.1416,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,2.3562,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,1.5708,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_axial,96,0.7854,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_mean,128,1.013,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_mean,129,1.013,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_mean,136,2.5355,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_rayleigh,151,1.236,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_rayleigh,152,0.3048,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_rayleigh,155,0.8070,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_vtest,166,2.486,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_circular.py,test_circ_vtest,170,0.2309,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_contingency.py,test_chi2_independence,106,22.717,sourced,table
+pingouin-0.7.0,pingouin-0.7.0/tests/test_contingency.py,test_chi2_independence,108,1.877e-06,sourced,table
+pingouin-0.7.0,pingouin-0.7.0/tests/test_contingency.py,test_chi2_independence,113,81.686,sourced,table
+pingouin-0.7.0,pingouin-0.7.0/tests/test_contingency.py,test_chi2_mcnemar,171,20.021,sourced,table
+pingouin-0.7.0,pingouin-0.7.0/tests/test_contingency.py,test_chi2_mcnemar,176,3.305e-06,sourced,table
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,31,0.1761221,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,32,0.3518659,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,37,0.1761221,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,38,0.175933,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,43,0.1761221,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,44,0.824067,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,50,0.4740823,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,51,0.008129768,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,59,0.3517241,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,63,0.5123,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,76,0.5123153,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,77,0.005316,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,84,0.4843,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,85,0.4842686,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,86,0.006693313,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,88,0.4843,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,90,0.4848,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,93,0.4951418,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,94,0.005403701,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,98,0.4940706950017,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_corr,116,1.478e-13,sourced,calculated using
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,163,0.5681692,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,164,0.001303059,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,167,0.5344372,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,168,0.003392904,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,172,0.4926007,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,173,0.009044164,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,176,0.5209208,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,177,0.005336187,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,184,0.5670793,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,185,0.001337718,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,188,0.5097489,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,189,0.005589687,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,193,0.4212351,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,194,0.02865483,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,197,0.4631883,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,198,0.01496857,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,202,0.4597143,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_partial_corr,203,0.01584262,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_distance_corr,285,0.7626762,sourced,compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_correlation.py,test_distance_corr,294,0.87996,sourced,compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_homoscedasticity,104,2.873569,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_homoscedasticity,105,0.090045,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,126,0.9987509,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,138,0.9691030,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,141,0.7271664,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,142,0.831161,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,148,0.9963275,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,150,0.9716288,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,154,0.8562148,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_epsilon,155,0.9684172,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_sphericity,183,0.8784418,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_sphericity,197,0.1523917,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_sphericity,210,0.8436,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_sphericity,218,0.58944,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_distribution.py,test_sphericity,220,0.21311,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,44,0.9420809,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,44,0.4675554,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,47,0.6041625,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,49,0.4771478,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,52,0.6041625,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,54,0.4771478,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,61,2.086694,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,68,0.226762,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,68,1.067645,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,72,0.08662825,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_esci,72,1.33603010,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,202,0.1961,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,204,0.4481248,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,206,2.0658,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,214,1.7107,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,215,1.002549,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,216,0.4225,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_convert_effsize,217,22.2606,sourced,https://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_effsize,271,1.002549,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_effsize,280,0.9254296,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_effsize,287,0.3958333,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_effsize_from_t,347,0.395131664,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_effsize_from_t,348,1.00458946,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_effsize.py,test_compute_effsize_from_t,349,1.0350983,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_equivalence.py,test_tost,38,0.9650974,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_equivalence.py,test_tost,42,0.9643479,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_equivalence.py,test_tost,43,0.00017933,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_equivalence.py,test_tost,47,0.9293826,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_equivalence.py,test_tost,48,0.8286101,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_fdr,44,0.399583333,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_fdr,44,0.171250000,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_fdr,44,0.001141667,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_sidak,83,5.29572982e-01,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_sidak,83,1.41265974e-01,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_sidak,83,4.99900010e-04,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_sidak,83,4.72268083e-01,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multicomp.py,test_sidak,83,9.74519603e-01,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,34,0.3243965,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,35,0.7523511,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,39,0.5400861,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,40,0.7173687,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,44,0.7288211,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_normality,45,0.1120792,sourced,in R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_multivariate_ttest,65,1.327,sourced,Tested against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_box_m,89,140.943,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_box_m,91,3.352034e-20,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_box_m,103,11.63419,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_box_m,105,0.8655372,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_box_m,111,0.70671,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_multivariate.py,test_box_m,113,0.8716249,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_mwu,82,0.5363,sourced,exact
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_mwu,83,0.4637,sourced,exact
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_mwu,84,0.5363,sourced,exact
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_friedman,159,0.3678794,sourced,JASP
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_friedman,183,0.08333333,sourced,JASP
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_cochran,197,6.706,sourced,http://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_cochran,198,0.034981,sourced,http://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_cochran,204,6.706,sourced,http://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_cochran,205,0.034981,sourced,http://
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_harrelldavis,233,271.72120054908913,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_nonparametric.py,test_harrelldavis,235,271.72120054908913,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tests,136,2.248,sourced,In R
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,621,411.7647059,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,621,104.5225624,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,621,158.3702659,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,621,674.6575342,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,624,0.0000012196,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,624,0.5812048336,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_tukey,624,0.1376213087,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_gameshowell,653,0.6980,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_gameshowell,653,0.3715,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_gameshowell,653,0.5228,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pairwise.py,test_pairwise_gameshowell,653,0.1401,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pandas.py,test_pandas,132,0.3565,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pandas.py,test_pandas,132,0.3961,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pandas.py,test_pandas,132,0.6542,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_pandas.py,test_pandas,132,0.5610,sourced,compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,53,5.17549,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,63,5.17549,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,69,5.17549,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,71,0.99823,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,78,1.0351,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,80,0.34807,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,84,1.0351,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,86,0.17403,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,90,1.0351,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,92,0.82597,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,99,2.44451,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,101,0.05833,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,105,2.44451,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,107,0.97084,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,115,2.44451,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,117,0.02916,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,135,2.84199,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,137,0.01749,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,141,2.84199,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,143,0.99126,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,147,2.84199,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,156,2.84199,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,157,9.49438,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,158,0.01837,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,162,2.84199,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,163,9.49438,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,164,0.99082,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,168,2.84199,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_ttest,169,9.49438,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_anova,182,6.791,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_anova,195,4.359,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_anova,209,4.359,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_welch_anova,399,8.3298,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_welch_anova,400,5.8901,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_welch_anova,402,0.5760,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,439,3.91280,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,440,0.02263,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,441,0.03998,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,452,3.91280,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,453,0.02263,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,454,0.03998,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,460,0.03998,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,470,0.06219,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,480,5.20065,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,482,0.34639,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,483,0.69433,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,484,0.30678,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,485,0.01670,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,488,0.34639,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_parametric.py,test_rm_anova,490,0.39397,sourced,Compare with
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,75,0.8809524,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,75,0.6904762,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,75,0.3095238,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,75,0.1190476,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,91,0.96666667,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,90,0.90000000,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,89,0.83333333,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,88,0.76666667,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,87,0.70000000,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,86,0.63333333,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,85,0.56666667,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,84,0.50000000,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,83,0.43333333,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,82,0.36666667,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,81,0.30000000,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,80,0.23333333,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,79,0.16666667,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,78,0.10000000,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_plotting.py,test_ppoints,77,0.03333333,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,26,0.6951493,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,29,0.6951493,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,32,26.13753,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,35,0.5769185,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,41,0.09004593,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,46,7.083752e-05,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,49,0.6951493,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,52,7.083752e-05,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,55,26.13753,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,58,0.5769185,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,64,0.09004593,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,68,0.5645044,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,69,33.36713,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,70,0.6604413,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,73,0.1798043,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,79,0.4633743,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,80,50.1508,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,81,0.8006879,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,84,0.2315111,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,88,0.4633743,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,89,50.1508,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,90,0.8006879,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,93,0.2315111,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,97,0.337939,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,98,63.76561,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,99,0.9091587,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest,100,0.4430163,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,111,0.4463552,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,112,0.8234684,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,115,0.2444025,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,119,0.0008011104,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,120,0.4463552,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,121,0.8234684,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,124,0.989896,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,128,0.3223224,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,129,0.9354168,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_ttest2n,131,0.46372,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_anova,142,0.5149793,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_anova,143,10.70313,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_anova,144,35.75789,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_anova,145,0.1254838,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_anova,147,0.2268337,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,166,0.9998070,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,169,0.9968277,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,172,0.5271828,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,175,0.6089353,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,178,0.13818,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,182,3.9274700428,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,183,5.129210021,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,192,0.0800112,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,193,0.12747503,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,194,0.02576957,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,198,3.652063e-9,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_rm_anova,202,0.0001797,file,
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,223,0.6378746,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,224,28.24841,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,225,0.5821478,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,226,0.1377332,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,229,0.7509873,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,230,0.01941224,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,231,22.60907,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,232,0.5286949,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,235,0.7509873,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,236,0.1118106,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,237,0.01941224,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,238,22.60907,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_corr,239,0.5286949,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,253,0.2686618,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,254,0.7706831,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,257,87.20954,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,258,121.1396,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,261,0.4885751,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,262,0.3962023,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_power.py,test_power_chi2,266,0.03089736,sourced,R package
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,57,0.17553,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,57,1.48155,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,58,0.61672,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,58,4.23286,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,59,0.1147,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,60,0.1057,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,76,6.321,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,76,3.145,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,79,3.106,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,90,0.9096,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,91,0.9078,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,179,0.31521913,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,179,0.05778011,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,180,84.50932,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,180,15.49068,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,182,100.0,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,194,0.31521913,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,194,0.05778011,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,195,84.50932,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,195,15.49068,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,199,0.01217479,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,199,0.31724368,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,199,0.06010737,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,201,3.12554,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,201,81.44355,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,201,15.43091,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,209,0.31521913,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,209,0.05778011,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,217,0.31521913,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,217,0.05778011,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,218,84.50932,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,218,15.49068,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,225,0.63912,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,225,0.03905,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,225,1.89530,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,226,0.10096,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,226,0.10984,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,226,0.60498,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,227,6.331,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,227,3.133,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,228,0.72296,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,229,0.43874,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,229,0.17896,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,229,0.69459,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,230,0.83949,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,230,0.25706,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,230,3.09602,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,231,0.3742,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,232,0.3613,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,238,0.71733,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,238,0.26924,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,239,0.10213,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,239,0.08525,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,240,7.024,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,240,3.158,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,242,0.51466,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,242,0.10007,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,243,0.9200,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,243,0.4384,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,244,0.9090,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,245,0.9072,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,254,0.2820,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,254,3.5597,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,255,0.1222,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,255,0.7355,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,257,0.03943,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,257,2.09935,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,258,0.52453,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,258,5.02015,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,259,0.05364,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,260,0.04358,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,266,0.85060,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,267,0.03719,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,269,0.77678,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,270,0.92443,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,271,0.8463,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_linear_regression,272,0.8447,sourced,compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,300,1.319,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,312,1.5046454,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,312,4.0777134,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,313,0.6287165,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,313,1.7609843,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,315,1.647,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,318,2.805,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,326,1.327,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,328,1.392,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,328,1.705,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,331,2.853,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,335,1.327,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,373,0.001239819,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,373,5.162541644,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,374,0.72439,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,375,7.177,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,375,7.127,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,377,6.582,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,378,3.743,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,382,1.239819,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,382,5.162542,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,383,0.1727,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,383,0.7244,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,384,7.177,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,384,7.127,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,386,6.582,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,387,1.578,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,387,3.743,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,393,0.04150582,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,394,0.02570,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,395,1.615,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,409,10.18,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,409,27.13,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,410,1.195,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,410,2.998,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,411,8.520,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,411,9.056,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_logistic_regression,411,9.049,sourced,Compare to
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_mediation_analysis,422,0.3565,sourced,Compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_mediation_analysis,422,0.3961,sourced,Compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_mediation_analysis,422,0.6542,sourced,Compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_mediation_analysis,422,0.5610,sourced,Compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_mediation_analysis,444,0.3956,sourced,Compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_regression.py,test_mediation_analysis,445,0.1714,sourced,Compare against
+pingouin-0.7.0,pingouin-0.7.0/tests/test_reliability.py,test_intraclass_corr,64,0.16472,sourced,Example from

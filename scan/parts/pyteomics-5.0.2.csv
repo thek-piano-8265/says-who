@@ -1,0 +1,9 @@
+package,file,test,line,number,status,hint
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_auxiliary.py,test_sigma_T,792,7.348469228,none,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_auxiliary.py,test_sigma_fdr,795,0.28263343,none,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_mass.py,test_fast_mass2_sanity,73,799.359964,none,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_mzml.py,test_cv_query,155,0.004935,file,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_mzml.py,test_cv_query,156,0.004935,file,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_pylab_aux.py,test_mgf_extraction,367,983.6,none,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_pylab_aux.py,test_mzml_extraction,375,445.34,none,
+pyteomics-5.0.2,pyteomics-5.0.2/tests/test_pylab_aux.py,test_kwarg_override,382,500.2,none,

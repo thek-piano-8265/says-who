@@ -1,0 +1,12 @@
+package,file,test,line,number,status,hint
+haversine-2.9.0,haversine-2.9.0/tests/test_haversine.py,test_haversine_deg_rad,39,180.0,file,
+haversine-2.9.0,haversine-2.9.0/tests/test_haversine.py,test_haversine_deg_rad_great_circle_distance,107,89.99999999999997,sourced,https://
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine.py,test_inverse_miles,42,2.3508,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine.py,test_inverse_miles,42,49.5803579218996,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine.py,test_nautical_inverse_miles,47,2.3508,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine.py,test_nautical_inverse_miles,47,48.69014586638915,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine.py,test_inverse_normalization,54,181.0,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine.py,test_inverse_normalization,60,179.0,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine_vector.py,test_inverse_normalization,39,181.0,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine_vector.py,test_inverse_normalization,53,179.0,none,
+haversine-2.9.0,haversine-2.9.0/tests/test_inverse_haversine_vector.py,test_inverse_normalization,54,0.840556,none,

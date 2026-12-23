@@ -1,0 +1,5 @@
+package,file,test,line,number,status,hint
+mne_connectivity-0.9.0,mne_connectivity-0.9.0/mne_connectivity/vector_ar/tests/test_var.py,test_regression,177,1.15471885,file,
+mne_connectivity-0.9.0,mne_connectivity-0.9.0/mne_connectivity/vector_ar/tests/test_var.py,test_regression,177,0.57735815,file,
+mne_connectivity-0.9.0,mne_connectivity-0.9.0/mne_connectivity/vector_ar/tests/test_var.py,test_regression,177,0.57736152,file,
+mne_connectivity-0.9.0,mne_connectivity-0.9.0/mne_connectivity/vector_ar/tests/test_var.py,test_regression,177,0.57733211,file,

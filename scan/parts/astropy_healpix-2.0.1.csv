@@ -1,0 +1,9 @@
+package,file,test,line,number,status,hint
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_core.py,test_nside_to_pixel_area,86,1.5978966540475428e-05,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_core.py,test_nside_to_pixel_resolution,92,13.741945647269624,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_core.py,test_bilinear_interpolation_weights,264,0.002283,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_core.py,test_bilinear_interpolation_weights,264,0.038815,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_core.py,test_bilinear_interpolation_weights,264,0.426179,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_core.py,test_bilinear_interpolation_weights,264,0.532723,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_high_level.py,test_pixel_area,18,1.5978966540475428e-05,file,
+astropy_healpix-2.0.1,astropy_healpix-2.0.1/astropy_healpix/tests/test_high_level.py,test_pixel_resolution,23,13.741945647269624,file,

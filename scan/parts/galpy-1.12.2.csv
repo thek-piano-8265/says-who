@@ -1,0 +1,103 @@
+package,file,test,line,number,status,hint
+galpy-1.12.2,galpy-1.12.2/tests/test_SpiralArmsPotential.py,test_OmegaP,2104,123.456,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleSpherical_far_apocentre,1903,200.0,sourced,analytic
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleAdiabatic_unboundz_actions_c,2219,1000.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_actions_c,3211,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_actions_c,3217,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_freqs_c,3629,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_freqs_c,3632,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_freqs_c,3635,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_freqs_c,3638,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_angles_c,3684,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_angles_c,3687,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_angles_c,3690,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_actionAngle.py,test_actionAngleStaeckel_unboundr_angles_c,3693,1000.0,sourced,in R
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_XYZ_to_lbd_jac_inverse,2867,180.0,sourced,analytical
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_XYZ_to_lbd_jac_inverse,2868,180.0,sourced,analytical
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_XYZ_to_lbd_jac_inverse,2872,180.0,sourced,analytical
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_XYZ_to_lbd_jac_inverse,2873,180.0,sourced,analytical
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_galcencyl_to_galcenrect_roundtrip,2908,150.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_galcencyl_to_galcenrect_roundtrip,2908,200.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_galsky_to_sky_jac,2992,180.0,sourced,against
+galpy-1.12.2,galpy-1.12.2/tests/test_coords.py,test_sky_to_customsky_jac,3025,180.0,sourced,against
+galpy-1.12.2,galpy-1.12.2/tests/test_evolveddiskdf.py,test_mildnonaxi_vertexdev_grid,540,180.0,sourced,calculated with
+galpy-1.12.2,galpy-1.12.2/tests/test_evolveddiskdf.py,test_mildnonaxi_vertexdev_grid,546,180.0,sourced,calculated with
+galpy-1.12.2,galpy-1.12.2/tests/test_evolveddiskdf.py,test_mildnonaxi_vertexdev_grid,559,180.0,sourced,calculated with
+galpy-1.12.2,galpy-1.12.2/tests/test_evolveddiskdf.py,test_mildnonaxi_vertexdev_direct,572,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_evolveddiskdf.py,test_elliptical_cold_vertexdev,932,180.0,sourced,analytically
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_physical_newOrbit,9997,230.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_physical_newOrbit,10003,230.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13788,279.23473479,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13789,38.78368896,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13792,130.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13795,200.94,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13796,286.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13797,13.50,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13803,319.31362024,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13806,38.86736390,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13809,251.9124,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13812,3258.996,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13815,1145.862,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13818,20.56,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13824,78.77,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13825,69.01,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13828,1.850,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13830,262.2,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13836,139.498,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13839,67.377,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_values,13851,553.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_simbad_mirror_fallback,13924,279.23473479,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_simbad_mirror_fallback,13925,130.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_simbad_mirror_fallback,13934,3258.996,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_simbad_unlisted_mirror,14009,3258.996,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_from_name_simbad_connection_lost,14099,3258.996,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbit.py,test_orbit_setup_sky_does_not_modify_input,16688,120.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9077,319.31362024,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9077,279.23473479,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9080,38.86736390,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9080,38.78368896,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9083,251.9124,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9083,130.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9086,3258.996,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9086,200.94,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9089,1145.862,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9089,286.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9092,20.56,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9092,13.50,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9097,319.31362024,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9097,279.23473479,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9100,38.86736390,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9100,38.78368896,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9103,251.9124,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9103,130.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9106,3258.996,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9106,200.94,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9109,1145.862,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9109,286.23,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9112,20.56,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_orbits.py,test_from_name_values,9112,13.50,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_potential.py,test_CompositePotential_explicit_units,10054,220.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_potential.py,test_CompositePotential_explicit_units,10065,230.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_potential.py,test_planarCompositePotential_explicit_units,10082,220.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_potential.py,test_planarCompositePotential_explicit_units,10093,230.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_potential.py,test_twopower_negative_beta_accuracy,15621,520.0,sourced,mpmath
+galpy-1.12.2,galpy-1.12.2/tests/test_potential.py,test_special_pow_or_inf,15903,1024.0,sourced,exact
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_adiabatic_gl,526,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_adiabatic_gl,529,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_adiabatic_gl,532,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_adiabatic_mc,544,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_adiabatic_mc,547,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_adiabatic_mc,550,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_staeckel_gl,561,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_staeckel_gl,566,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_staeckel_gl,570,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_staeckel_gl,574,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_staeckel_mc,585,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_qdf.py,test_tilt_staeckel_mc,590,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_quantity.py,test_quasiisothermaldf_method_value,16374,100.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_quantity.py,test_quasiisothermaldf_method_value,16547,10000.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_quantity.py,test_quasiisothermaldf_method_inputAsQuantity,16814,100.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_quantity.py,test_streamtrack_method_per_call_override,19948,220.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_quantity.py,test_streamtrack_nondefault_rovo,20000,200.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_streamTrack.py,test_streamTrack_custom_accessors_no_physical,1254,180.0,file,
+galpy-1.12.2,galpy-1.12.2/tests/test_streamTrack.py,test_streamTrack_custom_accessors_no_physical,1254,360.0,file,

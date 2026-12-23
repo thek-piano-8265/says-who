@@ -1,0 +1,61 @@
+package,file,test,line,number,status,hint
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_block_length.py,test_block_length,17,13.635665,none,
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_block_length.py,test_block_length,18,15.60894,none,
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_block_length.py,test_block_length,25,13.635665,none,
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_block_length.py,test_block_length,26,15.60894,none,
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_bootstrap.py,test_bca_against_bcajack,758,0.0004068984,sourced,https://
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_bootstrap.py,test_bca_against_bcajack,761,0.04764396,sourced,https://
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_bootstrap.py,test_bca_against_bcajack,764,0.5336561953393736,sourced,https://
+arch-9.0.0,arch-9.0.0/arch/tests/bootstrap/test_bootstrap.py,test_bca_against_bcajack,764,0.42719805360154717,sourced,https://
+arch-9.0.0,arch-9.0.0/arch/tests/covariance/test_andrews_bandwidth.py,test_fractional_bandwidth_matches_r,417,10.350529373033602,file,
+arch-9.0.0,arch-9.0.0/arch/tests/covariance/test_andrews_bandwidth.py,test_fractional_bandwidth_matches_r,419,8.8512947144139691,file,
+arch-9.0.0,arch-9.0.0/arch/tests/covariance/test_andrews_bandwidth.py,test_andrews_by_hand,455,1.1447,sourced,value from
+arch-9.0.0,arch-9.0.0/arch/tests/covariance/test_andrews_bandwidth.py,test_andrews_by_hand,463,1.3221,sourced,value from
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,75,91.65392,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,75,2.301629,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,75,11.65535,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,76,1.341955,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,76,0.017243,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,76,0.102846,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,77,68.29882,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,77,133.4834,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,77,113.3279,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,79,39.35663,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,80,4.759419,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,81,0.998438,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_dynamic_ols.py,test_basic,82,0.998425,sourced,Tested against
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_phillips_ouliaris.py,test_pval_extremes,165,0.996850543,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_smooth_pvalue_fit.py,test_round_toward,260,17.56130289,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_smooth_pvalue_fit.py,test_round_toward,261,17.5613029,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_smooth_pvalue_fit.py,test_round_toward,262,4.488823877,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_smooth_pvalue_fit.py,test_round_toward,263,4.488823878,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_no_options,74,3.09310,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_no_options,76,0.027106,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_no_lags,83,6.56880,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_nc_no_lags,87,3.88845,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_c_no_lags,92,6.56880,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_ct_no_lags,97,6.66705,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_adf_lags_10,101,2.28375,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_kpss,145,0.235581902996454,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_kpss_c,151,0.3276290340191141,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_pp,155,7.8076512,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_pp,158,108.1552688,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_pp_auto,176,8.135547778,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_pp_auto,178,118.7746451,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_dfgls_c,182,6.017304,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_dfgls_c,191,6.017304,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_dfgls_c,193,6.017304,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_dfgls,197,6.300927,file,
+arch-9.0.0,arch-9.0.0/arch/tests/unitroot/test_unitroot.py,test_dfgls_auto,205,2.9035369,file,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_recursions.py,test_bounds_check,1617,1010.0,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_variance_forecasting.py,test_skew_t_reference_density,2926,0.5525668775,file,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_variance_forecasting.py,test_bootstrap_rng,2663,100.5,file,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_constant_variance,382,100000.0,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_fixed_variance,1116,100000.0,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_aparch,1563,0.9997,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_aparch,1603,0.9997,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_aparch_delta,1664,0.9997,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_aparch_delta,1702,0.9997,none,
+arch-9.0.0,arch-9.0.0/arch/tests/univariate/test_volatility.py,test_fiaparch,1828,0.9997,none,
+arch-9.0.0,arch-9.0.0/arch/tests/utility/test_cov.py,test_cov_nw_2d_2lags,52,100.0,none,
+arch-9.0.0,arch-9.0.0/arch/tests/utility/test_cov.py,test_cov_nw_axis,64,100.0,none,

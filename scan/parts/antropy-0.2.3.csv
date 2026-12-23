@@ -1,0 +1,11 @@
+package,file,test,line,number,status,hint
+antropy-0.2.3,antropy-0.2.3/tests/test_entropy.py,test_perm_entropy,58,1.522,sourced,Compare with
+antropy-0.2.3,antropy-0.2.3/tests/test_entropy.py,test_sample_entropy,314,2.192,sourced,Compare with
+antropy-0.2.3,antropy-0.2.3/tests/test_entropy.py,test_sample_entropy,315,2.724,sourced,Compare with
+antropy-0.2.3,antropy-0.2.3/tests/test_entropy.py,test_app_entropy,341,2.076,sourced,Compare with
+antropy-0.2.3,antropy-0.2.3/tests/test_entropy.py,test_lziv_complexity,361,0.89624,sourced,Compare to
+antropy-0.2.3,antropy-0.2.3/tests/test_fractal.py,test_petrosian_fd,50,1.030,file,
+antropy-0.2.3,antropy-0.2.3/tests/test_fractal.py,test_katz_fd,57,5.783,file,
+antropy-0.2.3,antropy-0.2.3/tests/test_fractal.py,test_higuchi_fd,68,1.99030363,sourced,Compare with
+antropy-0.2.3,antropy-0.2.3/tests/test_fractal.py,test_detrended_fluctuation,78,0.4976,sourced,tested against
+antropy-0.2.3,antropy-0.2.3/tests/test_fractal.py,test_detrended_fluctuation,79,1.5848,sourced,tested against
